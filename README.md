@@ -136,7 +136,7 @@ Sayan_INBT025089_iNeuBytes/
 
 1. Open the required project folder.
 2. Read its individual `README.md` file for project-specific information.
-3. Open the Jupyter Notebook (`.ipynb`) to explore the implementation.
+3. Open the Google Colab Notebook (`.ipynb`) to explore the implementation.
 4. Follow the instructions provided in the notebook and project documentation to reproduce the work.
 5. Refer to the `results/` folder, where available, for saved outputs and evaluation results.
 
