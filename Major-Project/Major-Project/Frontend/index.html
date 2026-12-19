@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Customer Support Ticket Classifier</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+
+            <h1>Customer Support Ticket Classifier</h1>
+
+            <p>
+                AI-Based Automatic Ticket Classification
+                and Routing System
+            </p>
+
+        </header>
+
+
+        <main>
+
+            <form id="ticketForm">
+
+                <div class="form-group">
+
+                    <label for="subject">
+                        Ticket Subject
+                    </label>
+
+                    <input
+                        type="text"
+                        id="subject"
+                        placeholder="Enter ticket subject"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="body">
+                        Ticket Description
+                    </label>
+
+                    <textarea
+                        id="body"
+                        rows="7"
+                        placeholder="Describe your issue here..."
+                    ></textarea>
+
+                </div>
+
+
+                <button type="submit" id="predictBtn">
+                    Classify Ticket
+                </button>
+
+            </form>
+
+
+            <div id="loading" class="loading hidden">
+                Classifying your ticket...
+            </div>
+
+
+            <div id="result" class="result hidden">
+
+                <h2>Prediction Result</h2>
+
+                <p>
+                    Predicted Queue:
+                    <strong id="queue"></strong>
+                </p>
+
+                <p>
+                    Confidence:
+                    <strong id="confidence"></strong>
+                </p>
+
+            </div>
+
+
+            <div id="error" class="error hidden"></div>
+
+        </main>
+
+
+        <footer>
+
+            <p>
+                Major Project | Customer Support Ticket Classification
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
